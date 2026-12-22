@@ -10,7 +10,7 @@ The project learns representations of whole days from India's national Time Use 
 
 | Folder | Contents |
 | --- | --- |
-| `code/` | Pipeline scripts (`step4_build_tensors.py`: model-ready slot tensors, resumable after a crash) |
+| `code/` | Pipeline scripts: `step4_build_tensors.py` (model-ready slot tensors), `step5_pilot.py` (TUS-BERT and flat baseline, masking, GPU pilot); both resume after a crash |
 | `notebooks/` | Jupyter versions of the pipeline steps |
 | `docs/proposal/` | PhD research proposal (Word and Markdown exports; the live version is a Claude Doc) |
 | `docs/figures/` | The proposal's four figures as PNG images |
@@ -24,7 +24,7 @@ The project learns representations of whole days from India's national Time Use 
 | --- | --- | --- |
 | 1–3 | Download, convert to Parquet, build diaries and check against official 2019 figures | Done (Step 3 notebook kept on the laptop; add it to `notebooks/`) |
 | 4 | Build slot tensors, shared activity vocabulary and household splits | Done, 2026-12-22 |
-| 5 | Pilot training on a 6 GB GPU: memory, speed, batch size | Next |
+| 5 | Pilot on a 6 GB GPU: memory, speed, batch size, four short training runs | Code ready and tested (2026-12-22); to run on the laptop |
 
 ## Data: not in this repository
 
