@@ -19,3 +19,4 @@ Dated record of decisions and findings that the papers and thesis rely on. Newes
 | 2026-12-22 | Step 4 complete. 2019: 445,299 diaries, 9,436,777 records; 2024: 450,457 diaries, 10,128,216 records; 165 activity codes; no slot holds more than 3 activities | Final model input | results/step4/ |
 | 2026-12-22 | 2019 multi-activity slots: 43% simultaneous, 57% sequential within the half hour. Slot-level concurrency 13.6% (2019) vs 11.8% (2024), unweighted | Possible Study 3 result; check with weights first | notes/data-notes.md |
 | 2026-12-22 | GitHub repository created (private). Microdata and per-person outputs excluded by `.gitignore` (MoSPI terms) | Safe backup of code, documents and aggregate results | README.md |
+| 2026-12-22 | Standing rule: every change (code, results, figures, documents, notes) is committed and pushed to GitHub in the same session; rule recorded in `CLAUDE.md` | Papers and thesis can rely on the repository being current | CLAUDE.md |
