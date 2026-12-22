@@ -13,8 +13,9 @@ The project learns representations of whole days from India's national Time Use 
 | `code/` | Pipeline scripts (`step4_build_tensors.py`: model-ready slot tensors, resumable after a crash) |
 | `notebooks/` | Jupyter versions of the pipeline steps |
 | `docs/proposal/` | PhD research proposal (Word and Markdown exports; the live version is a Claude Doc) |
+| `docs/figures/` | The proposal's four figures as PNG images |
 | `docs/paper1/` | Paper 1 draft (TUS-BERT, for *Knowledge-Based Systems*) |
-| `notes/` | Data notes from profiling, and the publication plan |
+| `notes/` | Data notes from profiling, the publication plan, and a dated decision log |
 | `results/` | Aggregate check figures only (counts and shares, no unit-level records) |
 
 ## Pipeline status
