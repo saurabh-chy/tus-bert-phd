@@ -1,0 +1,21 @@
+{
+  "records": 9436777,
+  "persons": 445299,
+  "exact_duplicates_removed": 0,
+  "remaining_person_serial_duplicates": 0,
+  "flag_based_multi_share": 0.3482,
+  "distinct_codes": 165,
+  "slots_over_3": 0,
+  "empty_slots": 1,
+  "records_in_multi_slot": 3285988,
+  "multi_slots": 2908978,
+  "multi_slots_flag_missing": 1,
+  "multi_slots_flag_conflict": 0,
+  "structural_multi_share": 0.3482,
+  "split_counts": {
+    "train": 312277,
+    "test": 66651,
+    "val": 66371
+  },
+  "records_per_person_median": 20.0
+}

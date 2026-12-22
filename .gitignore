@@ -1,0 +1,32 @@
+# --- Survey microdata and anything derived per person: never commit (MoSPI data-use terms) ---
+*.csv
+*.parquet
+*.npy
+*.npz
+*.zip
+*.txt.gz
+analysis/
+data/
+2019/
+2024/
+_parts/
+_state/
+
+# Model checkpoints and logs (large, may encode individual records)
+*.pt
+*.pth
+*.ckpt
+checkpoints/
+runs/
+*.log
+
+# Python and notebook clutter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# Office lock files
+~$*
