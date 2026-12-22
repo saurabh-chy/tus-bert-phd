@@ -1,0 +1,56 @@
+{
+  "setseq_bs128": {
+    "model": "setseq",
+    "batch_size": 128,
+    "params": 3400104,
+    "sec_per_step": 0.0475,
+    "diaries_per_sec": 2694.1,
+    "est_full_epoch_min": 1.96,
+    "peak_gpu_memory_MB": 495.4
+  },
+  "setseq_bs256": {
+    "model": "setseq",
+    "batch_size": 256,
+    "params": 3400104,
+    "sec_per_step": 0.0583,
+    "diaries_per_sec": 4394.8,
+    "est_full_epoch_min": 1.2,
+    "peak_gpu_memory_MB": 833.8
+  },
+  "setseq_bs512": {
+    "model": "setseq",
+    "batch_size": 512,
+    "params": 3400104,
+    "sec_per_step": 0.1151,
+    "diaries_per_sec": 4447.2,
+    "est_full_epoch_min": 1.19,
+    "peak_gpu_memory_MB": 1511.8
+  },
+  "flat_bs128": {
+    "model": "flat",
+    "batch_size": 128,
+    "params": 3269288,
+    "sec_per_step": 0.0817,
+    "diaries_per_sec": 1566.1,
+    "est_full_epoch_min": 3.37,
+    "peak_gpu_memory_MB": 1049.4
+  },
+  "flat_bs256": {
+    "model": "flat",
+    "batch_size": 256,
+    "params": 3269288,
+    "sec_per_step": 0.1615,
+    "diaries_per_sec": 1585.6,
+    "est_full_epoch_min": 3.33,
+    "peak_gpu_memory_MB": 1928.3
+  },
+  "flat_bs512": {
+    "model": "flat",
+    "batch_size": 512,
+    "params": 3269288,
+    "sec_per_step": 0.3191,
+    "diaries_per_sec": 1604.3,
+    "est_full_epoch_min": 3.29,
+    "peak_gpu_memory_MB": 3702.7
+  }
+}

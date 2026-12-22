@@ -24,7 +24,7 @@ The project learns representations of whole days from India's national Time Use 
 | --- | --- | --- |
 | 1–3 | Download, convert to Parquet, build diaries and check against official 2019 figures | Done (Step 3 notebook kept on the laptop; add it to `notebooks/`) |
 | 4 | Build slot tensors, shared activity vocabulary and household splits | Done, 2026-12-22 |
-| 5 | Pilot on a 6 GB GPU: memory, speed, batch size, four short training runs | Code ready and tested (2026-12-22); to run on the laptop |
+| 5 | Pilot on a 6 GB GPU: memory, speed, batch size, training runs | v1 run 2026-12-22 (RTX 4050; results in `results/step5/pilot_v1`); v2 with fixes ready to run |
 
 ## Data: not in this repository
 

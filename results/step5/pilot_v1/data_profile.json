@@ -1,0 +1,12 @@
+{
+  "diaries": 50000,
+  "slot_share_0_1_2_3_activities": [
+    0.0,
+    0.8819,
+    0.1032,
+    0.0149
+  ],
+  "tokens_per_diary_mean": 54.4,
+  "tokens_per_diary_p95": 68.0,
+  "tokens_per_diary_max": 110.0
+}

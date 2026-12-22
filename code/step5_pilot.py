@@ -39,15 +39,16 @@ import torch.nn.functional as F
 
 # ---------------------------------------------------------------- settings
 BASE = Path(r"D:\My Activity Dataset for new PhD Lincoln")
+PILOT_VERSION = "v2"            # results go to analysis/step5/<PILOT_VERSION>
 YEAR = 2024                     # Study 1 pilot uses the 2024 training split
-N_TRAIN, N_VAL = 50_000, 10_000  # sample sizes for the pilot
+N_TRAIN, N_VAL = 400_000, 20_000  # v2: the whole 2024 training split (316,269 diaries)
 D_MODEL, N_LAYERS, N_HEADS, D_FFN, DROPOUT = 256, 4, 4, 1024, 0.1
 MASK_RATE = 0.15
 BENCH_BATCHES = [128, 256, 512]
 BENCH_WARMUP, BENCH_STEPS = 5, 30
-TRAIN_BATCH = 256
-EPOCHS = 2
-LR, WARMUP_STEPS, WEIGHT_DECAY = 3e-4, 200, 0.01
+TRAIN_BATCH = 512               # v1 pilot: fastest, 1.5 GB peak on the RTX 4050
+EPOCHS = 5
+LR, WARMUP_STEPS, WEIGHT_DECAY = 3e-4, 500, 0.01
 CKPT_EVERY = 200
 SEED, EVAL_SEED = 42, 2026
 RUNS = [("setseq", "slot"), ("setseq", "activity"), ("setseq", "span"), ("flat", "slot")]
@@ -167,6 +168,11 @@ def apply_mask(batch, entry, full, vocab_size):
     x["major"] = x["major"].clamp(max=2).masked_fill(entry, MAJOR_MASK)
     x["sim"] = x["sim"].clamp(max=3).masked_fill(full, SIM_MASK)
     x["nact"] = x["nact"].masked_fill(full, NACT_MASK)
+    # A fully masked slot becomes ONE mask token, so no model can count its hidden activities
+    # (in pilot v1 the flat model saw one mask token per hidden activity).
+    extra = full.unsqueeze(-1) & (torch.arange(MAX_ACT, device=full.device) > 0)
+    for k in ("act", "loc", "paid", "major"):
+        x[k] = x[k].masked_fill(extra, 0)
     true = batch["act"].long()
     B = true.shape[0]
     tgt = torch.zeros(B, N_SLOTS, vocab_size, device=true.device)
@@ -263,6 +269,8 @@ class FlatTransformer(nn.Module):
 def build_model(kind, vocab_size, device):
     torch.manual_seed(SEED)
     m = SetSeqTUSBERT(vocab_size) if kind == "setseq" else FlatTransformer(vocab_size)
+    with torch.no_grad():   # start near the true base rate (about 1 code per slot) instead of p = 0.5
+        m.head.bias.fill_(-math.log(vocab_size))
     return m.to(device)
 
 
@@ -500,7 +508,7 @@ def summarise(out, info, profile, bench, results, n_full_train, gpu_mem_gb):
 def main():
     global N_TRAIN, N_VAL, BENCH_BATCHES, EPOCHS, CKPT_EVERY, WARMUP_STEPS, TRAIN_BATCH
     step4 = BASE / "analysis" / "step4"
-    out = BASE / "analysis" / "step5"
+    out = BASE / "analysis" / "step5" / PILOT_VERSION
     out.mkdir(parents=True, exist_ok=True)
     setup_logging(out)
     info = device_info()
