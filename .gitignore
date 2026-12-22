@@ -30,3 +30,7 @@ venv/
 
 # Office lock files
 ~$*
+
+# --- Aggregate results ARE committed: everything under results/ (counts, scores, loss curves only) ---
+!results/
+!results/**

@@ -1,0 +1,38 @@
+{
+  "run": "flat_slot",
+  "model": "flat",
+  "masking": "slot",
+  "params": 3269288,
+  "train_diaries": 50000,
+  "batch_size": 256,
+  "epochs": 2,
+  "steps": 390,
+  "train_minutes": 1.15,
+  "epoch_evals": [
+    {
+      "val_loss_per_slot": 3.46373,
+      "micro_f1": 0.4544,
+      "macro_f1": 0.0085,
+      "concurrent_slots_micro_f1": 0.1288,
+      "recall_at_k": 0.4771,
+      "epoch": 1
+    },
+    {
+      "val_loss_per_slot": 2.22507,
+      "micro_f1": 0.6535,
+      "macro_f1": 0.1025,
+      "concurrent_slots_micro_f1": 0.4374,
+      "recall_at_k": 0.6522,
+      "epoch": 2
+    }
+  ],
+  "final": {
+    "val_loss_per_slot": 2.22507,
+    "micro_f1": 0.6535,
+    "macro_f1": 0.1025,
+    "concurrent_slots_micro_f1": 0.4374,
+    "recall_at_k": 0.6522,
+    "epoch": 2
+  },
+  "peak_gpu_memory_MB": 1928.9
+}

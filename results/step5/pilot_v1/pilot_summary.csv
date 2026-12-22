@@ -1,0 +1,5 @@
+run,model,masking,params,train_minutes,val_loss_per_slot,micro_f1,macro_f1,concurrent_slots_micro_f1,recall_at_k,epoch
+setseq_slot,setseq,slot,3400104,0.43,2.37114,0.6098,0.0794,0.1992,0.6384,2
+setseq_activity,setseq,activity,3400104,0.43,2.63749,0.5672,0.0647,0.0456,0.5781,2
+setseq_span,setseq,span,3400104,0.43,2.73613,0.5283,0.0527,0.0878,0.5567,2
+flat_slot,flat,slot,3269288,1.15,2.22507,0.6535,0.1025,0.4374,0.6522,2

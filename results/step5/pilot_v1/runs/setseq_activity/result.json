@@ -1,0 +1,38 @@
+{
+  "run": "setseq_activity",
+  "model": "setseq",
+  "masking": "activity",
+  "params": 3400104,
+  "train_diaries": 50000,
+  "batch_size": 256,
+  "epochs": 2,
+  "steps": 390,
+  "train_minutes": 0.43,
+  "epoch_evals": [
+    {
+      "val_loss_per_slot": 3.69888,
+      "micro_f1": 0.435,
+      "macro_f1": 0.0062,
+      "concurrent_slots_micro_f1": 0.0009,
+      "recall_at_k": 0.4336,
+      "epoch": 1
+    },
+    {
+      "val_loss_per_slot": 2.63749,
+      "micro_f1": 0.5672,
+      "macro_f1": 0.0647,
+      "concurrent_slots_micro_f1": 0.0456,
+      "recall_at_k": 0.5781,
+      "epoch": 2
+    }
+  ],
+  "final": {
+    "val_loss_per_slot": 2.63749,
+    "micro_f1": 0.5672,
+    "macro_f1": 0.0647,
+    "concurrent_slots_micro_f1": 0.0456,
+    "recall_at_k": 0.5781,
+    "epoch": 2
+  },
+  "peak_gpu_memory_MB": 834.1
+}
