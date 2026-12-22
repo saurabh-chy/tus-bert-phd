@@ -1,0 +1,133 @@
+{
+  "device": {
+    "device": "cuda",
+    "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU",
+    "gpu_memory_GB": 6.0,
+    "torch": "2.14.1+cu126",
+    "cuda": "12.6"
+  },
+  "data_profile": {
+    "diaries": 316269,
+    "slot_share_0_1_2_3_activities": [
+      0.0,
+      0.8819,
+      0.1032,
+      0.0149
+    ],
+    "tokens_per_diary_mean": 54.4,
+    "tokens_per_diary_p95": 68.0,
+    "tokens_per_diary_max": 124.0
+  },
+  "benchmark": {
+    "setseq_bs128": {
+      "model": "setseq",
+      "batch_size": 128,
+      "params": 3400104,
+      "sec_per_step": 0.0519,
+      "diaries_per_sec": 2464.9,
+      "est_full_epoch_min": 2.14,
+      "peak_gpu_memory_MB": 848.5
+    },
+    "setseq_bs256": {
+      "model": "setseq",
+      "batch_size": 256,
+      "params": 3400104,
+      "sec_per_step": 0.0573,
+      "diaries_per_sec": 4466.0,
+      "est_full_epoch_min": 1.18,
+      "peak_gpu_memory_MB": 1186.9
+    },
+    "setseq_bs512": {
+      "model": "setseq",
+      "batch_size": 512,
+      "params": 3400104,
+      "sec_per_step": 0.1165,
+      "diaries_per_sec": 4396.6,
+      "est_full_epoch_min": 1.2,
+      "peak_gpu_memory_MB": 1864.9
+    },
+    "flat_bs128": {
+      "model": "flat",
+      "batch_size": 128,
+      "params": 3269288,
+      "sec_per_step": 0.0834,
+      "diaries_per_sec": 1534.8,
+      "est_full_epoch_min": 3.43,
+      "peak_gpu_memory_MB": 1402.4
+    },
+    "flat_bs256": {
+      "model": "flat",
+      "batch_size": 256,
+      "params": 3269288,
+      "sec_per_step": 0.1629,
+      "diaries_per_sec": 1571.8,
+      "est_full_epoch_min": 3.36,
+      "peak_gpu_memory_MB": 2280.6
+    },
+    "flat_bs512": {
+      "model": "flat",
+      "batch_size": 512,
+      "params": 3269288,
+      "sec_per_step": 0.3191,
+      "diaries_per_sec": 1604.4,
+      "est_full_epoch_min": 3.29,
+      "peak_gpu_memory_MB": 4056.8
+    }
+  },
+  "runs": {
+    "setseq_slot": {
+      "model": "setseq",
+      "masking": "slot",
+      "params": 3400104,
+      "train_minutes": 6.42,
+      "val_loss_per_slot": 1.33911,
+      "micro_f1": 0.7736,
+      "macro_f1": 0.4492,
+      "concurrent_slots_micro_f1": 0.6198,
+      "recall_at_k": 0.7829,
+      "epoch": 5
+    },
+    "setseq_activity": {
+      "model": "setseq",
+      "masking": "activity",
+      "params": 3400104,
+      "train_minutes": 6.44,
+      "val_loss_per_slot": 1.50491,
+      "micro_f1": 0.7473,
+      "macro_f1": 0.4229,
+      "concurrent_slots_micro_f1": 0.3561,
+      "recall_at_k": 0.7594,
+      "epoch": 5
+    },
+    "setseq_span": {
+      "model": "setseq",
+      "masking": "span",
+      "params": 3400104,
+      "train_minutes": 6.42,
+      "val_loss_per_slot": 1.42638,
+      "micro_f1": 0.7583,
+      "macro_f1": 0.3744,
+      "concurrent_slots_micro_f1": 0.5582,
+      "recall_at_k": 0.7707,
+      "epoch": 5
+    },
+    "flat_slot": {
+      "model": "flat",
+      "masking": "slot",
+      "params": 3269288,
+      "train_minutes": 17.46,
+      "val_loss_per_slot": 1.36671,
+      "micro_f1": 0.7673,
+      "macro_f1": 0.4534,
+      "concurrent_slots_micro_f1": 0.588,
+      "recall_at_k": 0.7776,
+      "epoch": 5
+    }
+  },
+  "recommendation": {
+    "batch_size": 256,
+    "full_train_split_diaries": 316269,
+    "est_minutes_per_full_epoch": 1.18,
+    "est_hours_for_30_epochs": 0.6
+  }
+}
