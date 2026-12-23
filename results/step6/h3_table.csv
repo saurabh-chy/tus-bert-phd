@@ -1,0 +1,4 @@
+model,seeds,reorder_relative,timing_relative,difference,ci95,setseq_at_least_as_sensitive
+setseq,3,0.0000 ± 0.0000,0.1417 ± 0.0141,,,
+flat,3,0.0240 ± 0.0048,0.1529 ± 0.0087,,,
+timing: setseq minus flat,3,,,-0.01122,"[-0.01221, -0.0102]",False

@@ -1,0 +1,16 @@
+{
+  "employed": {
+    "balanced_accuracy": 0.9089,
+    "f1": 0.9052,
+    "auroc": 0.9607,
+    "control_balanced_accuracy": 0.4978,
+    "selectivity": 0.4111
+  },
+  "graduate": {
+    "balanced_accuracy": 0.7537,
+    "f1": 0.4478,
+    "auroc": 0.8299,
+    "control_balanced_accuracy": 0.5006,
+    "selectivity": 0.2531
+  }
+}

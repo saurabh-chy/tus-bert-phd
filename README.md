@@ -25,7 +25,7 @@ The project learns representations of whole days from India's national Time Use 
 | 1–3 | Download, convert to Parquet, build diaries and check against official 2019 figures | Done (Step 3 notebook kept on the laptop; add it to `notebooks/`) |
 | 4 | Build slot tensors, shared activity vocabulary and household splits | Done, 2026-12-22 |
 | 5 | Pilot on a 6 GB GPU: memory, speed, batch size, training runs | Done 2026-12-22 (RTX 4050): `results/step5/pilot_v2` (v1 kept for the record) |
-| 6 | Study 1 on TUS 2019: 28 training runs (5 seeds; ablations 3 seeds), frozen probes, perturbation tests, household bootstrap (H1–H3) | Code ready and tested (2026-12-22); running on the laptop |
+| 6 | Study 1 on TUS 2019: 28 training runs (5 seeds; ablations 3 seeds), frozen probes, perturbation tests, household bootstrap (H1–H3) | Running: 6 of 28 runs done (2026-12-23); interim results in `results/step6` |
 
 ## Data: not in this repository
 

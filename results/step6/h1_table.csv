@@ -1,0 +1,3 @@
+metric,seeds,setseq,flat,difference,ci95,non_inferiority_margin,non_inferior,p_inferior_by_margin,superior,p_one_sided
+micro_f1_all_hidden_slots,3,0.814,0.8101,0.0039,"[0.0036, 0.0042]",0.01,True,0.0,,
+micro_f1_concurrent_slots,3,0.7399,0.729,0.0109,"[0.01, 0.0118]",,,,True,0.0

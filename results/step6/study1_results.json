@@ -1,0 +1,97 @@
+{
+  "H1": [
+    {
+      "metric": "micro_f1_all_hidden_slots",
+      "seeds": 3,
+      "setseq": 0.814,
+      "flat": 0.8101,
+      "difference": 0.0039,
+      "ci95": [
+        0.0036,
+        0.0042
+      ],
+      "non_inferiority_margin": 0.01,
+      "non_inferior": true,
+      "p_inferior_by_margin": 0.0
+    },
+    {
+      "metric": "micro_f1_concurrent_slots",
+      "seeds": 3,
+      "setseq": 0.7399,
+      "flat": 0.729,
+      "difference": 0.0109,
+      "ci95": [
+        0.01,
+        0.0118
+      ],
+      "superior": true,
+      "p_one_sided": 0.0
+    }
+  ],
+  "H2": [
+    {
+      "label": "employed",
+      "masking": "slot",
+      "seeds": 3,
+      "balanced_accuracy": "0.9091 \u00b1 0.0005",
+      "auroc": "0.9613 \u00b1 0.0003",
+      "selectivity": "0.4110 \u00b1 0.0009"
+    },
+    {
+      "label": "graduate",
+      "masking": "slot",
+      "seeds": 3,
+      "balanced_accuracy": "0.7515 \u00b1 0.0022",
+      "auroc": "0.8297 \u00b1 0.0018",
+      "selectivity": "0.2502 \u00b1 0.0013"
+    }
+  ],
+  "H3": [
+    {
+      "model": "setseq",
+      "seeds": 3,
+      "reorder_relative": "0.0000 \u00b1 0.0000",
+      "timing_relative": "0.1417 \u00b1 0.0141"
+    },
+    {
+      "model": "flat",
+      "seeds": 3,
+      "reorder_relative": "0.0240 \u00b1 0.0048",
+      "timing_relative": "0.1529 \u00b1 0.0087"
+    },
+    {
+      "model": "timing: setseq minus flat",
+      "seeds": 3,
+      "difference": -0.01122,
+      "ci95": [
+        -0.01221,
+        -0.0102
+      ],
+      "setseq_at_least_as_sensitive": false
+    }
+  ],
+  "by_model": [
+    {
+      "model": "flat",
+      "masking": "slot",
+      "ablation": "none",
+      "runs": 3,
+      "test_micro_f1": "0.8101 \u00b1 0.0002",
+      "test_macro_f1": "0.7091 \u00b1 0.0023",
+      "test_concurrent_micro_f1": "0.7290 \u00b1 0.0022",
+      "best_epoch": "29.6667 \u00b1 0.5774",
+      "train_minutes": "104.7333 \u00b1 3.1005"
+    },
+    {
+      "model": "setseq",
+      "masking": "slot",
+      "ablation": "none",
+      "runs": 3,
+      "test_micro_f1": "0.8140 \u00b1 0.0011",
+      "test_macro_f1": "0.7147 \u00b1 0.0014",
+      "test_concurrent_micro_f1": "0.7399 \u00b1 0.0032",
+      "best_epoch": "29.6667 \u00b1 0.5774",
+      "train_minutes": "40.8000 \u00b1 1.7521"
+    }
+  ]
+}

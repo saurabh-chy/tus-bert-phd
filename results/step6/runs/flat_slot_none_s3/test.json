@@ -1,0 +1,9 @@
+{
+  "loss_per_slot": 1.15758,
+  "micro_f1": 0.8099,
+  "macro_f1": 0.7065,
+  "concurrent_micro_f1": 0.7315,
+  "recall_at_k": 0.8189,
+  "hidden_slots": 479750,
+  "hidden_concurrent_slots": 32419
+}

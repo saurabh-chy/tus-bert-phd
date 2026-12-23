@@ -1,0 +1,3 @@
+label,masking,seeds,balanced_accuracy,auroc,selectivity
+employed,slot,3,0.9091 ± 0.0005,0.9613 ± 0.0003,0.4110 ± 0.0009
+graduate,slot,3,0.7515 ± 0.0022,0.8297 ± 0.0018,0.2502 ± 0.0013
